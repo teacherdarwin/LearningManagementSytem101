@@ -1,0 +1,1397 @@
+{
+  "users": [
+    {
+      "id": "u-admin",
+      "username": "admin",
+      "email": "admin@mmsu.edu.ph",
+      "password": "mmsu2026",
+      "firstname": "Maria",
+      "lastname": "Santos",
+      "role": "admin",
+      "status": "active",
+      "idnumber": "ADM-0001",
+      "department": "Information Technology Center",
+      "phone": "+63 77 670 1000",
+      "city": "City of Batac",
+      "country": "Philippines",
+      "description": "Site administrator of the MMSU Virtual Learning Environment.",
+      "created": "2026-12-05T09:49:23.417Z",
+      "lastlogin": "2026-12-05T09:49:23.417Z"
+    },
+    {
+      "id": "u-jomar",
+      "username": "jomar.aquino",
+      "email": "jomar.aquino@mmsu.edu.ph",
+      "password": "mmsu2026",
+      "firstname": "Jomar",
+      "lastname": "Aquino",
+      "role": "teacher",
+      "status": "active",
+      "idnumber": "EMP-1042",
+      "department": "College of Computing and Information Sciences",
+      "phone": "+63 917 555 0142",
+      "city": "Laoag City",
+      "country": "Philippines",
+      "description": "Assistant Professor, CCIS. Teaches CS 101 and IT 210.",
+      "created": "2026-12-05T09:49:23.417Z",
+      "lastlogin": "2026-12-04T01:15:00.000Z"
+    },
+    {
+      "id": "u-lorna",
+      "username": "lorna.bautista",
+      "email": "lorna.bautista@mmsu.edu.ph",
+      "password": "mmsu2026",
+      "firstname": "Lorna",
+      "lastname": "Bautista",
+      "role": "teacher",
+      "status": "active",
+      "idnumber": "EMP-1187",
+      "department": "College of Teacher Education",
+      "phone": "+63 918 555 0187",
+      "city": "Badoc",
+      "country": "Philippines",
+      "description": "Associate Professor, CTE. Handles GE 105 and ED 201.",
+      "created": "2026-12-05T09:49:23.417Z",
+      "lastlogin": "2026-12-03T06:30:00.000Z"
+    },
+    {
+      "id": "u-juan",
+      "username": "2021-00123",
+      "email": "juan.delacruz@mmsu.edu.ph",
+      "password": "mmsu2026",
+      "firstname": "Juan",
+      "lastname": "Dela Cruz",
+      "role": "student",
+      "status": "active",
+      "idnumber": "2021-00123",
+      "department": "College of Computing and Information Sciences",
+      "phone": "+63 995 111 2233",
+      "city": "Paoay",
+      "country": "Philippines",
+      "description": "BS Information Technology, 3rd year.",
+      "created": "2026-12-05T09:49:23.417Z",
+      "lastlogin": "2026-12-05T00:05:00.000Z"
+    },
+    {
+      "id": "u-ana",
+      "username": "2021-00456",
+      "email": "ana.reyes@mmsu.edu.ph",
+      "password": "mmsu2026",
+      "firstname": "Ana",
+      "lastname": "Reyes",
+      "role": "student",
+      "status": "active",
+      "idnumber": "2021-00456",
+      "department": "College of Computing and Information Sciences",
+      "phone": "+63 995 111 4455",
+      "city": "Batac",
+      "country": "Philippines",
+      "description": "BS Computer Science, 3rd year.",
+      "created": "2026-12-05T09:49:23.417Z",
+      "lastlogin": "2026-12-04T11:40:00.000Z"
+    },
+    {
+      "id": "u-mark",
+      "username": "2022-00789",
+      "email": "mark.villanueva@mmsu.edu.ph",
+      "password": "mmsu2026",
+      "firstname": "Mark",
+      "lastname": "Villanueva",
+      "role": "student",
+      "status": "active",
+      "idnumber": "2022-00789",
+      "department": "College of Computing and Information Sciences",
+      "phone": "+63 995 111 6677",
+      "city": "San Nicolas",
+      "country": "Philippines",
+      "description": "BS Information Systems, 2nd year.",
+      "created": "2026-12-05T09:49:23.417Z",
+      "lastlogin": "2026-12-02T02:12:00.000Z"
+    },
+    {
+      "id": "u-kyla",
+      "username": "2022-01045",
+      "email": "kyla.domingo@mmsu.edu.ph",
+      "password": "mmsu2026",
+      "firstname": "Kyla Mae",
+      "lastname": "Domingo",
+      "role": "student",
+      "status": "active",
+      "idnumber": "2022-01045",
+      "department": "College of Teacher Education",
+      "phone": "+63 995 111 8899",
+      "city": "Currimao",
+      "country": "Philippines",
+      "description": "Bachelor of Elementary Education, 3rd year.",
+      "created": "2026-12-05T09:49:23.417Z",
+      "lastlogin": "2026-12-03T08:20:00.000Z"
+    },
+    {
+      "id": "u-paolo",
+      "username": "2023-00112",
+      "email": "paolo.fernandez@mmsu.edu.ph",
+      "password": "mmsu2026",
+      "firstname": "Paolo",
+      "lastname": "Fernandez",
+      "role": "student",
+      "status": "active",
+      "idnumber": "2023-00112",
+      "department": "College of Teacher Education",
+      "phone": "+63 995 222 1133",
+      "city": "Batac",
+      "country": "Philippines",
+      "description": "Bachelor of Secondary Education, 2nd year.",
+      "created": "2026-12-05T09:49:23.417Z",
+      "lastlogin": "2026-11-30T03:02:00.000Z"
+    },
+    {
+      "id": "u-christine",
+      "username": "2023-00334",
+      "email": "christine.ramos@mmsu.edu.ph",
+      "password": "mmsu2026",
+      "firstname": "Christine Joy",
+      "lastname": "Ramos",
+      "role": "student",
+      "status": "active",
+      "idnumber": "2023-00334",
+      "department": "College of Teacher Education",
+      "phone": "+63 995 222 3344",
+      "city": "Marcos",
+      "country": "Philippines",
+      "description": "Bachelor of Physical Education, 2nd year.",
+      "created": "2026-12-05T09:49:23.417Z",
+      "lastlogin": "2026-11-29T01:45:00.000Z"
+    },
+    {
+      "id": "u-ivan",
+      "username": "2021-00998",
+      "email": "ivan.mercado@mmsu.edu.ph",
+      "password": "mmsu2026",
+      "firstname": "Ivan",
+      "lastname": "Mercado",
+      "role": "student",
+      "status": "active",
+      "idnumber": "2021-00998",
+      "department": "College of Computing and Information Sciences",
+      "phone": "+63 995 222 5566",
+      "city": "Dingras",
+      "country": "Philippines",
+      "description": "BS Information Technology, 4th year.",
+      "created": "2026-12-05T09:49:23.417Z",
+      "lastlogin": "2026-11-26T12:25:00.000Z"
+    }
+  ],
+  "categories": [
+    {
+      "id": "cat-ccis",
+      "name": "College of Computing and Information Sciences",
+      "idnumber": "CCIS",
+      "description": "Course sites for CCIS programs.",
+      "sortorder": 1
+    },
+    {
+      "id": "cat-cte",
+      "name": "College of Teacher Education",
+      "idnumber": "CTE",
+      "description": "Course sites for CTE programs.",
+      "sortorder": 2
+    },
+    {
+      "id": "cat-ge",
+      "name": "General Education",
+      "idnumber": "GE",
+      "description": "University-wide general education courses.",
+      "sortorder": 3
+    }
+  ],
+  "courses": [
+    {
+      "id": "c-cs101",
+      "categoryId": "cat-ccis",
+      "fullname": "CS 101 – Introduction to Computing",
+      "shortname": "CS101",
+      "summary": "Fundamentals of computing: hardware, number systems, logic, and algorithmic problem solving. Lecture 2 units, laboratory 1 unit.",
+      "visible": 1,
+      "teacherId": "u-jomar",
+      "startdate": "2026-10-31T00:00:00+08:00",
+      "enddate": "2027-02-08T00:00:00+08:00",
+      "enrollmentKey": "CS101",
+      "selfEnroll": 1,
+      "numsections": 4,
+      "color": "#104600",
+      "created": "2026-12-05T09:49:23.417Z"
+    },
+    {
+      "id": "c-it210",
+      "categoryId": "cat-ccis",
+      "fullname": "IT 210 – Web Systems and Technologies",
+      "shortname": "IT210",
+      "summary": "Design and implementation of web systems using HTML, CSS, JavaScript and a server-side runtime. Project-based, requires instructor enrolment key.",
+      "visible": 1,
+      "teacherId": "u-jomar",
+      "startdate": "2026-11-07T00:00:00+08:00",
+      "enddate": "2027-02-15T00:00:00+08:00",
+      "enrollmentKey": "IT210",
+      "selfEnroll": 0,
+      "numsections": 4,
+      "color": "#0f6cbf",
+      "created": "2026-12-05T09:49:23.417Z"
+    },
+    {
+      "id": "c-ge105",
+      "categoryId": "cat-ge",
+      "fullname": "GE 105 – Understanding the Self",
+      "shortname": "GE105",
+      "summary": "Philosophical, sociological and psychological perspectives on identity, with reflective writing across the semester.",
+      "visible": 1,
+      "teacherId": "u-lorna",
+      "startdate": "2026-11-05T00:00:00+08:00",
+      "enddate": "2027-02-13T00:00:00+08:00",
+      "enrollmentKey": "GE105",
+      "selfEnroll": 1,
+      "numsections": 3,
+      "color": "#8e4a9e",
+      "created": "2026-12-05T09:49:23.417Z"
+    },
+    {
+      "id": "c-ed201",
+      "categoryId": "cat-cte",
+      "fullname": "ED 201 – Educational Technology",
+      "shortname": "ED201",
+      "summary": "Selection, integration and evaluation of digital tools for teaching and learning. Requires instructor enrolment key.",
+      "visible": 1,
+      "teacherId": "u-lorna",
+      "startdate": "2026-11-15T00:00:00+08:00",
+      "enddate": "2027-02-23T00:00:00+08:00",
+      "enrollmentKey": "ED201",
+      "selfEnroll": 0,
+      "numsections": 3,
+      "color": "#008196",
+      "created": "2026-12-05T09:49:23.417Z"
+    }
+  ],
+  "enrollments": [
+    {
+      "id": "e-cs101-jomar",
+      "courseId": "c-cs101",
+      "userId": "u-jomar",
+      "role": "editingteacher",
+      "status": "active",
+      "enrolledAt": "2026-10-31T00:59:00.000Z",
+      "lastaccess": "2026-12-05T01:10:00.000Z"
+    },
+    {
+      "id": "e-it210-jomar",
+      "courseId": "c-it210",
+      "userId": "u-jomar",
+      "role": "editingteacher",
+      "status": "active",
+      "enrolledAt": "2026-11-07T00:59:00.000Z",
+      "lastaccess": "2026-12-04T07:40:00.000Z"
+    },
+    {
+      "id": "e-ge105-lorna",
+      "courseId": "c-ge105",
+      "userId": "u-lorna",
+      "role": "editingteacher",
+      "status": "active",
+      "enrolledAt": "2026-11-05T00:59:00.000Z",
+      "lastaccess": "2026-12-04T05:05:00.000Z"
+    },
+    {
+      "id": "e-ed201-lorna",
+      "courseId": "c-ed201",
+      "userId": "u-lorna",
+      "role": "editingteacher",
+      "status": "active",
+      "enrolledAt": "2026-11-15T00:59:00.000Z",
+      "lastaccess": "2026-12-03T00:30:00.000Z"
+    },
+    {
+      "id": "e-c-cs101-u-juan",
+      "courseId": "c-cs101",
+      "userId": "u-juan",
+      "role": "student",
+      "status": "active",
+      "enrolledAt": "2026-11-10T01:59:00.000Z",
+      "lastaccess": "2026-12-05T02:15:00.000Z"
+    },
+    {
+      "id": "e-c-cs101-u-ana",
+      "courseId": "c-cs101",
+      "userId": "u-ana",
+      "role": "student",
+      "status": "active",
+      "enrolledAt": "2026-11-11T01:59:00.000Z",
+      "lastaccess": "2026-12-04T03:15:00.000Z"
+    },
+    {
+      "id": "e-c-cs101-u-mark",
+      "courseId": "c-cs101",
+      "userId": "u-mark",
+      "role": "student",
+      "status": "active",
+      "enrolledAt": "2026-11-12T01:59:00.000Z",
+      "lastaccess": "2026-12-03T04:15:00.000Z"
+    },
+    {
+      "id": "e-c-cs101-u-kyla",
+      "courseId": "c-cs101",
+      "userId": "u-kyla",
+      "role": "student",
+      "status": "active",
+      "enrolledAt": "2026-11-13T01:59:00.000Z",
+      "lastaccess": "2026-12-02T05:15:00.000Z"
+    },
+    {
+      "id": "e-c-cs101-u-paolo",
+      "courseId": "c-cs101",
+      "userId": "u-paolo",
+      "role": "student",
+      "status": "active",
+      "enrolledAt": "2026-11-14T01:59:00.000Z",
+      "lastaccess": "2026-12-01T06:15:00.000Z"
+    },
+    {
+      "id": "e-c-it210-u-juan",
+      "courseId": "c-it210",
+      "userId": "u-juan",
+      "role": "student",
+      "status": "active",
+      "enrolledAt": "2026-11-15T01:59:00.000Z",
+      "lastaccess": "2026-11-30T07:15:00.000Z"
+    },
+    {
+      "id": "e-c-it210-u-ana",
+      "courseId": "c-it210",
+      "userId": "u-ana",
+      "role": "student",
+      "status": "active",
+      "enrolledAt": "2026-11-16T01:59:00.000Z",
+      "lastaccess": "2026-12-05T08:15:00.000Z"
+    },
+    {
+      "id": "e-c-it210-u-ivan",
+      "courseId": "c-it210",
+      "userId": "u-ivan",
+      "role": "student",
+      "status": "active",
+      "enrolledAt": "2026-11-17T01:59:00.000Z",
+      "lastaccess": "2026-12-04T09:15:00.000Z"
+    },
+    {
+      "id": "e-c-ge105-u-juan",
+      "courseId": "c-ge105",
+      "userId": "u-juan",
+      "role": "student",
+      "status": "active",
+      "enrolledAt": "2026-11-18T01:59:00.000Z",
+      "lastaccess": "2026-12-03T02:15:00.000Z"
+    },
+    {
+      "id": "e-c-ge105-u-kyla",
+      "courseId": "c-ge105",
+      "userId": "u-kyla",
+      "role": "student",
+      "status": "active",
+      "enrolledAt": "2026-11-10T01:59:00.000Z",
+      "lastaccess": "2026-12-02T03:15:00.000Z"
+    },
+    {
+      "id": "e-c-ge105-u-christine",
+      "courseId": "c-ge105",
+      "userId": "u-christine",
+      "role": "student",
+      "status": "active",
+      "enrolledAt": "2026-11-11T01:59:00.000Z",
+      "lastaccess": "2026-12-01T04:15:00.000Z"
+    },
+    {
+      "id": "e-c-ge105-u-mark",
+      "courseId": "c-ge105",
+      "userId": "u-mark",
+      "role": "student",
+      "status": "active",
+      "enrolledAt": "2026-11-12T01:59:00.000Z",
+      "lastaccess": "2026-11-30T05:15:00.000Z"
+    },
+    {
+      "id": "e-c-ed201-u-ana",
+      "courseId": "c-ed201",
+      "userId": "u-ana",
+      "role": "student",
+      "status": "active",
+      "enrolledAt": "2026-11-13T01:59:00.000Z",
+      "lastaccess": "2026-12-05T06:15:00.000Z"
+    },
+    {
+      "id": "e-c-ed201-u-paolo",
+      "courseId": "c-ed201",
+      "userId": "u-paolo",
+      "role": "student",
+      "status": "active",
+      "enrolledAt": "2026-11-14T01:59:00.000Z",
+      "lastaccess": "2026-12-04T07:15:00.000Z"
+    },
+    {
+      "id": "e-c-ed201-u-christine",
+      "courseId": "c-ed201",
+      "userId": "u-christine",
+      "role": "student",
+      "status": "active",
+      "enrolledAt": "2026-11-15T01:59:00.000Z",
+      "lastaccess": "2026-12-03T08:15:00.000Z"
+    }
+  ],
+  "sections": [
+    {
+      "id": "s-cs101-1",
+      "courseId": "c-cs101",
+      "sectionnum": 1,
+      "name": "Getting started",
+      "summary": "Course guide, announcements and the tools we will use.",
+      "visible": 1
+    },
+    {
+      "id": "s-cs101-2",
+      "courseId": "c-cs101",
+      "sectionnum": 2,
+      "name": "Number systems and data representation",
+      "summary": "Binary, octal, hexadecimal and how data is stored.",
+      "visible": 1
+    },
+    {
+      "id": "s-cs101-3",
+      "courseId": "c-cs101",
+      "sectionnum": 3,
+      "name": "Logic and problem solving",
+      "summary": "Truth tables, boolean algebra and flowcharts.",
+      "visible": 1
+    },
+    {
+      "id": "s-cs101-4",
+      "courseId": "c-cs101",
+      "sectionnum": 4,
+      "name": "Machine problem clinic",
+      "summary": "Consultation section for the machine problem.",
+      "visible": 1
+    },
+    {
+      "id": "s-it210-1",
+      "courseId": "c-it210",
+      "sectionnum": 1,
+      "name": "Getting started",
+      "summary": "Syllabus, teams and development environment.",
+      "visible": 1
+    },
+    {
+      "id": "s-it210-2",
+      "courseId": "c-it210",
+      "sectionnum": 2,
+      "name": "HTML and CSS foundations",
+      "summary": "Semantic markup and responsive layout.",
+      "visible": 1
+    },
+    {
+      "id": "s-it210-3",
+      "courseId": "c-it210",
+      "sectionnum": 3,
+      "name": "Server-side fundamentals",
+      "summary": "Routing, templating and data persistence.",
+      "visible": 1
+    },
+    {
+      "id": "s-it210-4",
+      "courseId": "c-it210",
+      "sectionnum": 4,
+      "name": "Capstone build",
+      "summary": "Team project build and demo.",
+      "visible": 1
+    },
+    {
+      "id": "s-ge105-1",
+      "courseId": "c-ge105",
+      "sectionnum": 1,
+      "name": "Course orientation",
+      "summary": "Course guide and class introductions.",
+      "visible": 1
+    },
+    {
+      "id": "s-ge105-2",
+      "courseId": "c-ge105",
+      "sectionnum": 2,
+      "name": "The self from various perspectives",
+      "summary": "Philosophy, sociology and psychology.",
+      "visible": 1
+    },
+    {
+      "id": "s-ge105-3",
+      "courseId": "c-ge105",
+      "sectionnum": 3,
+      "name": "Managing and caring for the self",
+      "summary": "Wellness, goal setting and reflection.",
+      "visible": 1
+    },
+    {
+      "id": "s-ed201-1",
+      "courseId": "c-ed201",
+      "sectionnum": 1,
+      "name": "Orientation",
+      "summary": "Course guide and tool audit.",
+      "visible": 1
+    },
+    {
+      "id": "s-ed201-2",
+      "courseId": "c-ed201",
+      "sectionnum": 2,
+      "name": "Digital tools for learning",
+      "summary": "Learning management systems and collaboration tools.",
+      "visible": 1
+    },
+    {
+      "id": "s-ed201-3",
+      "courseId": "c-ed201",
+      "sectionnum": 3,
+      "name": "Assessment with technology",
+      "summary": "Formative assessment and feedback tools.",
+      "visible": 1
+    }
+  ],
+  "activities": [
+    {
+      "id": "a-cs101-syllabus",
+      "courseId": "c-cs101",
+      "sectionId": "s-cs101-1",
+      "type": "page",
+      "name": "Course syllabus and grading system",
+      "intro": "This course introduces the fundamentals of computing. By the end of the semester you should be able to:\n\n1. Explain how data is represented inside a computer.\n2. Convert between binary, octal, decimal and hexadecimal.\n3. Construct truth tables and simple flowcharts for a given problem.\n4. Use a learning management system to submit requirements on time.\n\nAssessment\n- Laboratory activities 40%\n- Quizzes 20%\n- Machine problem 25%\n- Final examination 15%\n\nLate submissions incur a 5% deduction per day.",
+      "duedate": "",
+      "opendate": "2026-10-31T00:59:00.000Z",
+      "maxgrade": 0,
+      "visible": 1,
+      "completion": "auto",
+      "sortorder": 1,
+      "config": "{\"completionView\":true}"
+    },
+    {
+      "id": "a-cs101-news",
+      "courseId": "c-cs101",
+      "sectionId": "s-cs101-1",
+      "type": "forum",
+      "name": "Announcements",
+      "intro": "Official announcements from your instructor. Only teachers can start a discussion here.",
+      "duedate": "",
+      "opendate": "2026-10-31T00:59:00.000Z",
+      "maxgrade": 0,
+      "visible": 1,
+      "completion": "none",
+      "sortorder": 2,
+      "config": "{\"announcement\":true}"
+    },
+    {
+      "id": "a-cs101-url",
+      "courseId": "c-cs101",
+      "sectionId": "s-cs101-1",
+      "type": "url",
+      "name": "Moodle documentation",
+      "intro": "Reference site for the LMS features we use in class.",
+      "duedate": "",
+      "opendate": "2026-10-31T00:59:00.000Z",
+      "maxgrade": 0,
+      "visible": 1,
+      "completion": "auto",
+      "sortorder": 3,
+      "config": "{\"url\":\"https://docs.moodle.org\"}"
+    },
+    {
+      "id": "a-cs101-page1",
+      "courseId": "c-cs101",
+      "sectionId": "s-cs101-2",
+      "type": "page",
+      "name": "Lecture 1 – What is a computer?",
+      "intro": "A computer is an electronic device that accepts data (input), processes it according to stored instructions, produces information (output) and can store both data and results.\n\nThe four primary operations\n1. Input – keyboards, sensors, cameras, touchscreens.\n2. Processing – the CPU executes instructions from memory.\n3. Output – displays, printers, actuators.\n4. Storage – volatile memory (RAM) and non-volatile storage (SSD, HDD).\n\nGenerations of computers run from vacuum tubes (1940s) to integrated circuits and today's multicore processors.",
+      "duedate": "",
+      "opendate": "2026-11-05T00:59:00.000Z",
+      "maxgrade": 0,
+      "visible": 1,
+      "completion": "auto",
+      "sortorder": 1,
+      "config": "{}"
+    },
+    {
+      "id": "a-cs101-lab1",
+      "courseId": "c-cs101",
+      "sectionId": "s-cs101-2",
+      "type": "assign",
+      "name": "Laboratory Activity 1 – Number systems",
+      "intro": "Convert the following and show your complete solution:\n\n1. 156 (decimal) → binary, octal, hexadecimal\n2. 10110110 (binary) → decimal\n3. 2F (hexadecimal) → decimal\n4. Add 1101 + 1011 in binary\n5. Explain why hexadecimal is convenient for programmers.\n\nSubmit your answers as online text. Write your full name and student number at the top.",
+      "duedate": "2026-12-09T15:59:00.000Z",
+      "opendate": "2026-11-26T00:59:00.000Z",
+      "maxgrade": 100,
+      "visible": 1,
+      "completion": "auto",
+      "sortorder": 2,
+      "config": "{\"submissionType\":\"text\",\"fileNote\":\"Attach a link to your scanned solution if you prefer.\"}"
+    },
+    {
+      "id": "a-cs101-quiz1",
+      "courseId": "c-cs101",
+      "sectionId": "s-cs101-2",
+      "type": "quiz",
+      "name": "Quiz 1 – Computing fundamentals",
+      "intro": "Five items, 30 minutes, three attempts. Your highest attempt is recorded in the gradebook.",
+      "duedate": "2026-12-14T15:59:00.000Z",
+      "opendate": "2026-12-03T00:59:00.000Z",
+      "maxgrade": 50,
+      "visible": 1,
+      "completion": "auto",
+      "sortorder": 3,
+      "config": "{\"timeLimit\":30,\"attempts\":3,\"passGrade\":30,\"shuffle\":false}"
+    },
+    {
+      "id": "a-cs101-forum1",
+      "courseId": "c-cs101",
+      "sectionId": "s-cs101-3",
+      "type": "forum",
+      "name": "Ask the class",
+      "intro": "Open forum for questions about lectures and laboratory activities. Answer your classmates when you can.",
+      "duedate": "",
+      "opendate": "2026-11-15T00:59:00.000Z",
+      "maxgrade": 0,
+      "visible": 1,
+      "completion": "auto",
+      "sortorder": 1,
+      "config": "{\"announcement\":false}"
+    },
+    {
+      "id": "a-cs101-lab2",
+      "courseId": "c-cs101",
+      "sectionId": "s-cs101-3",
+      "type": "assign",
+      "name": "Laboratory Activity 2 – Truth tables",
+      "intro": "Construct truth tables for the following expressions and identify whether each is a tautology, contradiction or contingency:\n\n1. (p ∧ q) → p\n2. p ∨ ¬p\n3. (p → q) ∧ (q → r) → (p → r)\n\nSubmit as online text.",
+      "duedate": "2026-12-16T15:59:00.000Z",
+      "opendate": "2026-11-29T00:59:00.000Z",
+      "maxgrade": 100,
+      "visible": 1,
+      "completion": "auto",
+      "sortorder": 2,
+      "config": "{\"submissionType\":\"text\"}"
+    },
+    {
+      "id": "a-cs101-mp1",
+      "courseId": "c-cs101",
+      "sectionId": "s-cs101-4",
+      "type": "assign",
+      "name": "Machine Problem 1 – Flowchart and pseudocode",
+      "intro": "Design a program that reads 10 scores, computes the average, and prints the highest and lowest scores. Submit a flowchart (image link or description) and your pseudocode.",
+      "duedate": "2026-12-23T15:59:00.000Z",
+      "opendate": "2026-12-02T00:59:00.000Z",
+      "maxgrade": 150,
+      "visible": 1,
+      "completion": "auto",
+      "sortorder": 1,
+      "config": "{\"submissionType\":\"text\"}"
+    },
+    {
+      "id": "a-it210-syllabus",
+      "courseId": "c-it210",
+      "sectionId": "s-it210-1",
+      "type": "page",
+      "name": "Course guide",
+      "intro": "This course builds a complete web system: semantic HTML, responsive CSS, accessible components, server-side rendering and a small database-backed API.\n\nDeliverables: project proposal (15%), quiz (10%), weekly exercises (35%), final capstone demo (40%).",
+      "duedate": "",
+      "opendate": "2026-11-07T00:59:00.000Z",
+      "maxgrade": 0,
+      "visible": 1,
+      "completion": "auto",
+      "sortorder": 1,
+      "config": "{}"
+    },
+    {
+      "id": "a-it210-proposal",
+      "courseId": "c-it210",
+      "sectionId": "s-it210-1",
+      "type": "assign",
+      "name": "Project proposal",
+      "intro": "In two pages, describe the web system your team will build: problem, users, features, data model and technology stack. One submission per team; list every member.",
+      "duedate": "2026-12-11T15:59:00.000Z",
+      "opendate": "2026-11-21T00:59:00.000Z",
+      "maxgrade": 100,
+      "visible": 1,
+      "completion": "auto",
+      "sortorder": 2,
+      "config": "{}"
+    },
+    {
+      "id": "a-it210-forum",
+      "courseId": "c-it210",
+      "sectionId": "s-it210-2",
+      "type": "forum",
+      "name": "Project teams",
+      "intro": "Post your team name, members and proposed project. Reply to confirm membership.",
+      "duedate": "",
+      "opendate": "2026-11-15T00:59:00.000Z",
+      "maxgrade": 0,
+      "visible": 1,
+      "completion": "auto",
+      "sortorder": 1,
+      "config": "{\"announcement\":false}"
+    },
+    {
+      "id": "a-it210-quiz",
+      "courseId": "c-it210",
+      "sectionId": "s-it210-2",
+      "type": "quiz",
+      "name": "Quiz 1 – HTML and CSS",
+      "intro": "Three items, 20 minutes, two attempts.",
+      "duedate": "2026-12-15T15:59:00.000Z",
+      "opendate": "2026-12-04T00:59:00.000Z",
+      "maxgrade": 30,
+      "visible": 1,
+      "completion": "auto",
+      "sortorder": 2,
+      "config": "{\"timeLimit\":20,\"attempts\":2,\"passGrade\":18}"
+    },
+    {
+      "id": "a-ge105-page",
+      "courseId": "c-ge105",
+      "sectionId": "s-ge105-1",
+      "type": "page",
+      "name": "Course guide and reflection journal",
+      "intro": "GE 105 explores the self from philosophical, sociological, anthropological and psychological perspectives.\n\nYou will keep a reflection journal (40%), submit a personal analysis paper (30%) and take a final assessment (30%).",
+      "duedate": "",
+      "opendate": "2026-11-05T00:59:00.000Z",
+      "maxgrade": 0,
+      "visible": 1,
+      "completion": "auto",
+      "sortorder": 1,
+      "config": "{}"
+    },
+    {
+      "id": "a-ge105-intro",
+      "courseId": "c-ge105",
+      "sectionId": "s-ge105-1",
+      "type": "forum",
+      "name": "Introduce yourself",
+      "intro": "Tell the class your name, programme, hometown and one thing you want to understand about yourself this semester.",
+      "duedate": "",
+      "opendate": "2026-11-05T00:59:00.000Z",
+      "maxgrade": 0,
+      "visible": 1,
+      "completion": "auto",
+      "sortorder": 2,
+      "config": "{\"announcement\":false}"
+    },
+    {
+      "id": "a-ge105-reflection",
+      "courseId": "c-ge105",
+      "sectionId": "s-ge105-2",
+      "type": "assign",
+      "name": "Reflection paper 1 – The self in philosophy",
+      "intro": "In 500–800 words, compare how Plato, Descartes and Hume answer the question 'what is the self?'. Conclude with your own position.",
+      "duedate": "2026-12-13T15:59:00.000Z",
+      "opendate": "2026-11-23T00:59:00.000Z",
+      "maxgrade": 50,
+      "visible": 1,
+      "completion": "auto",
+      "sortorder": 1,
+      "config": "{}"
+    },
+    {
+      "id": "a-ed201-page",
+      "courseId": "c-ed201",
+      "sectionId": "s-ed201-1",
+      "type": "page",
+      "name": "Course guide",
+      "intro": "ED 201 prepares future teachers to select, integrate and evaluate technology in instruction.\n\nRequirements: tool audit (20%), lesson redesign (30%), assessment portfolio (25%), final demo teaching (25%).",
+      "duedate": "",
+      "opendate": "2026-11-15T00:59:00.000Z",
+      "maxgrade": 0,
+      "visible": 1,
+      "completion": "auto",
+      "sortorder": 1,
+      "config": "{}"
+    },
+    {
+      "id": "a-ed201-assign",
+      "courseId": "c-ed201",
+      "sectionId": "s-ed201-2",
+      "type": "assign",
+      "name": "Lesson redesign with technology",
+      "intro": "Choose one lesson from your field study, then redesign it around a digital tool. Submit the original plan, the redesigned plan and a short justification.",
+      "duedate": "2026-12-18T15:59:00.000Z",
+      "opendate": "2026-11-27T00:59:00.000Z",
+      "maxgrade": 100,
+      "visible": 1,
+      "completion": "auto",
+      "sortorder": 1,
+      "config": "{}"
+    },
+    {
+      "id": "a-ed201-forum",
+      "courseId": "c-ed201",
+      "sectionId": "s-ed201-3",
+      "type": "forum",
+      "name": "Digital tools in the classroom",
+      "intro": "Share one digital tool you would use in your future classroom and explain how you would assess its impact on learning.",
+      "duedate": "",
+      "opendate": "2026-11-20T00:59:00.000Z",
+      "maxgrade": 0,
+      "visible": 1,
+      "completion": "auto",
+      "sortorder": 1,
+      "config": "{\"announcement\":false}"
+    }
+  ],
+  "submissions": [
+    {
+      "id": "sub-lab1-juan",
+      "activityId": "a-cs101-lab1",
+      "userId": "u-juan",
+      "status": "submitted",
+      "text": "Juan Dela Cruz – 2021-00123\n\n1. 156 = 10011100₂ = 234₈ = 9C₁₆\n2. 10110110₂ = 182\n3. 2F₁₆ = 47\n4. 1101 + 1011 = 11000₂\n5. Hexadecimal is compact: one hex digit maps to exactly four binary bits.",
+      "filename": "",
+      "submittedAt": "2026-12-03T13:40:00.000Z",
+      "attemptNumber": 1
+    },
+    {
+      "id": "sub-lab1-ana",
+      "activityId": "a-cs101-lab1",
+      "userId": "u-ana",
+      "status": "submitted",
+      "text": "Ana Reyes – 2021-00456\n\nAll conversions with complete solutions are in the attached document.",
+      "filename": "ana-reyes-lab1.pdf",
+      "submittedAt": "2026-12-02T10:12:00.000Z",
+      "attemptNumber": 1
+    },
+    {
+      "id": "sub-reflect-kyla",
+      "activityId": "a-ge105-reflection",
+      "userId": "u-kyla",
+      "status": "submitted",
+      "text": "Kyla Mae Domingo – 2022-01045\n\nThe self for Plato is the rational soul; for Descartes it is the thinking thing; Hume argues there is no permanent self, only a bundle of perceptions…",
+      "filename": "",
+      "submittedAt": "2026-12-04T14:05:00.000Z",
+      "attemptNumber": 1
+    }
+  ],
+  "quiz_questions": [
+    {
+      "id": "q-cs101-1",
+      "activityId": "a-cs101-quiz1",
+      "type": "multichoice",
+      "question": "Which of the following is NOT a primary operation of a computer?",
+      "options": "[\"Input\",\"Processing\",\"Compilation\",\"Storage\"]",
+      "answer": "\"Compilation\"",
+      "points": 10,
+      "sortorder": 1
+    },
+    {
+      "id": "q-cs101-2",
+      "activityId": "a-cs101-quiz1",
+      "type": "truefalse",
+      "question": "A byte is made up of 8 bits.",
+      "options": "[\"True\",\"False\"]",
+      "answer": "\"True\"",
+      "points": 10,
+      "sortorder": 2
+    },
+    {
+      "id": "q-cs101-3",
+      "activityId": "a-cs101-quiz1",
+      "type": "multichoice",
+      "question": "Which number system uses only the digits 0 and 1?",
+      "options": "[\"Decimal\",\"Binary\",\"Octal\",\"Hexadecimal\"]",
+      "answer": "\"Binary\"",
+      "points": 10,
+      "sortorder": 3
+    },
+    {
+      "id": "q-cs101-4",
+      "activityId": "a-cs101-quiz1",
+      "type": "shortanswer",
+      "question": "Write the full name of the CPU.",
+      "options": "[]",
+      "answer": "[\"central processing unit\"]",
+      "points": 10,
+      "sortorder": 4
+    },
+    {
+      "id": "q-cs101-5",
+      "activityId": "a-cs101-quiz1",
+      "type": "truefalse",
+      "question": "RAM is non-volatile memory.",
+      "options": "[\"True\",\"False\"]",
+      "answer": "\"False\"",
+      "points": 10,
+      "sortorder": 5
+    },
+    {
+      "id": "q-it210-1",
+      "activityId": "a-it210-quiz",
+      "type": "multichoice",
+      "question": "Which element is used for the main content of a page?",
+      "options": "[\"<section>\",\"<main>\",\"<div>\",\"<article>\"]",
+      "answer": "\"<main>\"",
+      "points": 10,
+      "sortorder": 1
+    },
+    {
+      "id": "q-it210-2",
+      "activityId": "a-it210-quiz",
+      "type": "shortanswer",
+      "question": "What does CSS stand for?",
+      "options": "[]",
+      "answer": "[\"cascading style sheets\",\"cascading style sheet\"]",
+      "points": 10,
+      "sortorder": 2
+    },
+    {
+      "id": "q-it210-3",
+      "activityId": "a-it210-quiz",
+      "type": "truefalse",
+      "question": "The alt attribute is required for accessible images.",
+      "options": "[\"True\",\"False\"]",
+      "answer": "\"True\"",
+      "points": 10,
+      "sortorder": 3
+    }
+  ],
+  "quiz_attempts": [
+    {
+      "id": "att-cs101-juan-1",
+      "activityId": "a-cs101-quiz1",
+      "userId": "u-juan",
+      "attemptNumber": 1,
+      "startedAt": "2026-12-04T01:00:00.000Z",
+      "submittedAt": "2026-12-04T01:22:00.000Z",
+      "state": "finished",
+      "score": 40,
+      "maxscore": 50,
+      "answers": "{\"q-cs101-1\":\"Compilation\",\"q-cs101-2\":\"True\",\"q-cs101-3\":\"Binary\",\"q-cs101-4\":\"Central Processing Unit\",\"q-cs101-5\":\"True\"}"
+    },
+    {
+      "id": "att-cs101-ana-1",
+      "activityId": "a-cs101-quiz1",
+      "userId": "u-ana",
+      "attemptNumber": 1,
+      "startedAt": "2026-12-04T02:00:00.000Z",
+      "submittedAt": "2026-12-04T02:18:00.000Z",
+      "state": "finished",
+      "score": 50,
+      "maxscore": 50,
+      "answers": "{\"q-cs101-1\":\"Compilation\",\"q-cs101-2\":\"True\",\"q-cs101-3\":\"Binary\",\"q-cs101-4\":\"central processing unit\",\"q-cs101-5\":\"False\"}"
+    },
+    {
+      "id": "att-it210-juan-1",
+      "activityId": "a-it210-quiz",
+      "userId": "u-juan",
+      "attemptNumber": 1,
+      "startedAt": "2026-12-03T12:00:00.000Z",
+      "submittedAt": "2026-12-03T12:15:00.000Z",
+      "state": "finished",
+      "score": 20,
+      "maxscore": 30,
+      "answers": "{\"q-it210-1\":\"<main>\",\"q-it210-2\":\"Cascading Style Sheets\",\"q-it210-3\":\"False\"}"
+    }
+  ],
+  "forum_discussions": [
+    {
+      "id": "d-cs101-news1",
+      "activityId": "a-cs101-news",
+      "userId": "u-jomar",
+      "subject": "Welcome to CS 101 – please read the syllabus",
+      "message": "Good day, everyone. Our course site is now open. Read the course syllabus in the first section, then complete Laboratory Activity 1 before the deadline. Consultation hours are every Tuesday and Thursday, 3:00–5:00 PM at CCIS Room 204.",
+      "pinned": 1,
+      "created": "2026-11-01T01:00:00.000Z",
+      "lastpost": "2026-11-03T02:30:00.000Z"
+    },
+    {
+      "id": "d-cs101-news2",
+      "activityId": "a-cs101-news",
+      "userId": "u-jomar",
+      "subject": "Quiz 1 is now open",
+      "message": "Quiz 1 covers number systems and data representation. You have three attempts and your highest score counts. The quiz closes on the date shown in the calendar.",
+      "pinned": 0,
+      "created": "2026-12-03T00:15:00.000Z",
+      "lastpost": "2026-12-03T00:15:00.000Z"
+    },
+    {
+      "id": "d-cs101-forum1",
+      "activityId": "a-cs101-forum1",
+      "userId": "u-juan",
+      "subject": "Clarification on hexadecimal conversion",
+      "message": "Sir, when converting 156 to hexadecimal, do we divide repeatedly by 16? My answer is 9C but I want to confirm the grouping method.",
+      "pinned": 0,
+      "created": "2026-11-30T11:20:00.000Z",
+      "lastpost": "2026-12-01T00:10:00.000Z"
+    },
+    {
+      "id": "d-it210-team1",
+      "activityId": "a-it210-forum",
+      "userId": "u-ana",
+      "subject": "Team A – Barangay Health Records System",
+      "message": "Our team proposes a barangay health record system with appointment scheduling and a simple reporting dashboard. Members: Ana Reyes, Juan Dela Cruz, Ivan Mercado.",
+      "pinned": 0,
+      "created": "2026-11-25T07:00:00.000Z",
+      "lastpost": "2026-11-26T03:00:00.000Z"
+    },
+    {
+      "id": "d-ge105-intro1",
+      "activityId": "a-ge105-intro",
+      "userId": "u-kyla",
+      "subject": "Hello from Currimao",
+      "message": "Hi everyone! I am Kyla Mae Domingo from Currimao, Bachelor of Elementary Education. I want to understand why my self-image changes depending on who I am with.",
+      "pinned": 0,
+      "created": "2026-11-26T05:40:00.000Z",
+      "lastpost": "2026-11-27T01:00:00.000Z"
+    },
+    {
+      "id": "d-ed201-tools1",
+      "activityId": "a-ed201-forum",
+      "userId": "u-paolo",
+      "subject": "Using a learning management system in Grade 7",
+      "message": "I would use an LMS for weekly quizzes and reading materials so learners who are absent can catch up. I would measure impact through quiz scores and submission rates.",
+      "pinned": 0,
+      "created": "2026-11-29T08:10:00.000Z",
+      "lastpost": "2026-11-30T06:00:00.000Z"
+    }
+  ],
+  "forum_posts": [
+    {
+      "id": "p-news1-1",
+      "discussionId": "d-cs101-news1",
+      "userId": "u-juan",
+      "parentId": "",
+      "subject": "Re: Welcome to CS 101 – please read the syllabus",
+      "message": "Thank you, Sir. I have read the syllabus and submitted Laboratory Activity 1.",
+      "created": "2026-11-03T02:30:00.000Z"
+    },
+    {
+      "id": "p-forum1-1",
+      "discussionId": "d-cs101-forum1",
+      "userId": "u-jomar",
+      "parentId": "",
+      "subject": "Re: Clarification on hexadecimal conversion",
+      "message": "Yes, repeated division by 16 works. 156 ÷ 16 = 9 remainder 12 (C), so 156 = 9C₁₆. Grouping four binary bits is also valid: 1001 1100.",
+      "created": "2026-12-01T00:10:00.000Z"
+    },
+    {
+      "id": "p-it210-1",
+      "discussionId": "d-it210-team1",
+      "userId": "u-juan",
+      "parentId": "",
+      "subject": "Re: Team A – Barangay Health Records System",
+      "message": "Confirming I am part of Team A. I can handle the data model.",
+      "created": "2026-11-26T03:00:00.000Z"
+    },
+    {
+      "id": "p-ge105-1",
+      "discussionId": "d-ge105-intro1",
+      "userId": "u-lorna",
+      "parentId": "",
+      "subject": "Re: Hello from Currimao",
+      "message": "Welcome, Kyla. That is exactly the kind of question this course asks us to sit with. Keep a note of it for your first reflection.",
+      "created": "2026-11-27T01:00:00.000Z"
+    },
+    {
+      "id": "p-ed201-1",
+      "discussionId": "d-ed201-tools1",
+      "userId": "u-christine",
+      "parentId": "",
+      "subject": "Re: Using a learning management system in Grade 7",
+      "message": "I like the idea of measuring impact with submission rates. Our school also uses printed modules, so a blended approach may be more realistic.",
+      "created": "2026-11-30T06:00:00.000Z"
+    }
+  ],
+  "grades": [
+    {
+      "id": "g-lab1-juan",
+      "courseId": "c-cs101",
+      "activityId": "a-cs101-lab1",
+      "userId": "u-juan",
+      "itemname": "Laboratory Activity 1 – Number systems",
+      "grade": 88,
+      "maxgrade": 100,
+      "graderId": "u-jomar",
+      "gradedAt": "2026-12-04T06:10:00.000Z",
+      "feedback": "Solutions are correct. Write the base subscript consistently next time."
+    },
+    {
+      "id": "g-lab1-ana",
+      "courseId": "c-cs101",
+      "activityId": "a-cs101-lab1",
+      "userId": "u-ana",
+      "itemname": "Laboratory Activity 1 – Number systems",
+      "grade": 95,
+      "maxgrade": 100,
+      "graderId": "u-jomar",
+      "gradedAt": "2026-12-04T06:20:00.000Z",
+      "feedback": "Very thorough. Clear presentation."
+    },
+    {
+      "id": "g-reflect-kyla",
+      "courseId": "c-ge105",
+      "activityId": "a-ge105-reflection",
+      "userId": "u-kyla",
+      "itemname": "Reflection paper 1 – The self in philosophy",
+      "grade": 44,
+      "maxgrade": 50,
+      "graderId": "u-lorna",
+      "gradedAt": "2026-12-05T00:30:00.000Z",
+      "feedback": "Strong comparison. Deepen your own position in the conclusion."
+    }
+  ],
+  "events": [
+    {
+      "id": "ev-midterm",
+      "courseId": "",
+      "activityId": "",
+      "name": "Midterm examination week",
+      "description": "No regular classes. Check each course site for the examination schedule.",
+      "timestart": "2026-12-19T00:00:00.000Z",
+      "timeduration": 0,
+      "type": "site",
+      "userId": "u-admin"
+    },
+    {
+      "id": "ev-cs101-review",
+      "courseId": "c-cs101",
+      "activityId": "",
+      "name": "CS 101 online review session",
+      "description": "Optional review before Quiz 1. Join through the course forum.",
+      "timestart": "2026-12-12T07:00:00.000Z",
+      "timeduration": 2,
+      "type": "course",
+      "userId": "u-jomar"
+    },
+    {
+      "id": "ev-ge105-webinar",
+      "courseId": "c-ge105",
+      "activityId": "",
+      "name": "GE 105 wellness webinar",
+      "description": "Guest speaker from the Guidance Office on managing academic stress.",
+      "timestart": "2026-12-10T05:30:00.000Z",
+      "timeduration": 2,
+      "type": "course",
+      "userId": "u-lorna"
+    },
+    {
+      "id": "ev-ed201-demo",
+      "courseId": "c-ed201",
+      "activityId": "",
+      "name": "Demo teaching schedule release",
+      "description": "Groupings and schedule for the final demo teaching will be posted.",
+      "timestart": "2026-12-21T01:00:00.000Z",
+      "timeduration": 0,
+      "type": "course",
+      "userId": "u-lorna"
+    }
+  ],
+  "messages": [
+    {
+      "id": "m-1",
+      "fromId": "u-jomar",
+      "toId": "u-juan",
+      "subject": "Laboratory Activity 1",
+      "body": "Juan, your solutions are correct but please write the base subscript consistently. Check the feedback in the gradebook.",
+      "created": "2026-12-04T06:15:00.000Z",
+      "readAt": "2026-12-04T10:00:00.000Z"
+    },
+    {
+      "id": "m-2",
+      "fromId": "u-juan",
+      "toId": "u-jomar",
+      "subject": "Re: Laboratory Activity 1",
+      "body": "Noted, Sir. Thank you for the feedback. I will follow the format for Laboratory Activity 2.",
+      "created": "2026-12-04T10:05:00.000Z",
+      "readAt": "2026-12-04T11:00:00.000Z"
+    },
+    {
+      "id": "m-3",
+      "fromId": "u-lorna",
+      "toId": "u-kyla",
+      "subject": "Reflection paper feedback",
+      "body": "Kyla, your reflection paper is graded. Please read the feedback before the next session.",
+      "created": "2026-12-05T00:35:00.000Z",
+      "readAt": ""
+    }
+  ],
+  "notifications": [
+    {
+      "id": "n-1",
+      "userId": "u-juan",
+      "subject": "Assignment graded: Laboratory Activity 1 – Number systems",
+      "body": "Your submission has been graded. Score: 88 / 100.",
+      "link": "/mod/assign/a-cs101-lab1",
+      "created": "2026-12-04T06:10:00.000Z",
+      "readAt": ""
+    },
+    {
+      "id": "n-2",
+      "userId": "u-juan",
+      "subject": "New message from Jomar Aquino",
+      "body": "Laboratory Activity 1",
+      "link": "/messages?with=u-jomar",
+      "created": "2026-12-04T06:15:00.000Z",
+      "readAt": ""
+    },
+    {
+      "id": "n-3",
+      "userId": "u-kyla",
+      "subject": "Assignment graded: Reflection paper 1 – The self in philosophy",
+      "body": "Your submission has been graded. Score: 44 / 50.",
+      "link": "/mod/assign/a-ge105-reflection",
+      "created": "2026-12-05T00:30:00.000Z",
+      "readAt": ""
+    },
+    {
+      "id": "n-4",
+      "userId": "u-ana",
+      "subject": "Quiz 1 attempt submitted",
+      "body": "Your attempt for Quiz 1 – Computing fundamentals was submitted. Score: 50 / 50.",
+      "link": "/mod/quiz/a-cs101-quiz1",
+      "created": "2026-12-04T02:18:00.000Z",
+      "readAt": "2026-12-04T04:00:00.000Z"
+    }
+  ],
+  "completion": [
+    {
+      "id": "cp-juan-syllabus",
+      "activityId": "a-cs101-syllabus",
+      "userId": "u-juan",
+      "completed": 1,
+      "completedAt": "2026-11-05T01:59:00.000Z"
+    },
+    {
+      "id": "cp-juan-page1",
+      "activityId": "a-cs101-page1",
+      "userId": "u-juan",
+      "completed": 1,
+      "completedAt": "2026-11-07T01:30:00.000Z"
+    },
+    {
+      "id": "cp-juan-quiz1",
+      "activityId": "a-cs101-quiz1",
+      "userId": "u-juan",
+      "completed": 1,
+      "completedAt": "2026-12-04T01:22:00.000Z"
+    },
+    {
+      "id": "cp-ana-syllabus",
+      "activityId": "a-cs101-syllabus",
+      "userId": "u-ana",
+      "completed": 1,
+      "completedAt": "2026-11-04T06:59:00.000Z"
+    },
+    {
+      "id": "cp-ana-page1",
+      "activityId": "a-cs101-page1",
+      "userId": "u-ana",
+      "completed": 1,
+      "completedAt": "2026-11-05T06:20:00.000Z"
+    },
+    {
+      "id": "cp-ana-lab1",
+      "activityId": "a-cs101-lab1",
+      "userId": "u-ana",
+      "completed": 1,
+      "completedAt": "2026-12-02T10:12:00.000Z"
+    },
+    {
+      "id": "cp-ana-quiz1",
+      "activityId": "a-cs101-quiz1",
+      "userId": "u-ana",
+      "completed": 1,
+      "completedAt": "2026-12-04T02:18:00.000Z"
+    },
+    {
+      "id": "cp-kyla-ge-page",
+      "activityId": "a-ge105-page",
+      "userId": "u-kyla",
+      "completed": 1,
+      "completedAt": "2026-11-11T02:59:00.000Z"
+    },
+    {
+      "id": "cp-kyla-intro",
+      "activityId": "a-ge105-intro",
+      "userId": "u-kyla",
+      "completed": 1,
+      "completedAt": "2026-11-26T05:40:00.000Z"
+    },
+    {
+      "id": "cp-paolo-ed-page",
+      "activityId": "a-ed201-page",
+      "userId": "u-paolo",
+      "completed": 1,
+      "completedAt": "2026-11-17T01:59:00.000Z"
+    }
+  ],
+  "logs": [
+    {
+      "id": "log-1",
+      "userId": "u-jomar",
+      "action": "graded",
+      "target": "a-cs101-lab1",
+      "detail": "Graded Juan Dela Cruz: 88/100",
+      "created": "2026-12-04T06:10:00.000Z"
+    },
+    {
+      "id": "log-2",
+      "userId": "u-admin",
+      "action": "created",
+      "target": "c-ed201",
+      "detail": "Created course ED 201 – Educational Technology",
+      "created": "2026-11-15T00:00:00.000Z"
+    },
+    {
+      "id": "log-3",
+      "userId": "u-ana",
+      "action": "submitted",
+      "target": "a-cs101-quiz1",
+      "detail": "Submitted quiz attempt 1 with score 50/50",
+      "created": "2026-12-04T02:18:00.000Z"
+    },
+    {
+      "id": "log-4",
+      "userId": "u-lorna",
+      "action": "graded",
+      "target": "a-ge105-reflection",
+      "detail": "Graded Kyla Mae Domingo: 44/50",
+      "created": "2026-12-05T00:30:00.000Z"
+    }
+  ],
+  "settings": [
+    {
+      "id": "set-siteName",
+      "key": "siteName",
+      "value": "MMSU Virtual Learning Environment"
+    },
+    {
+      "id": "set-siteShortName",
+      "key": "siteShortName",
+      "value": "mVLE"
+    },
+    {
+      "id": "set-supportEmail",
+      "key": "supportEmail",
+      "value": "support@mmsu.edu.ph"
+    },
+    {
+      "id": "set-frontpage",
+      "key": "frontpage",
+      "value": "Welcome to the MMSU Virtual Learning Environment. Log in with your campus account to open your courses, submit requirements and check your grades."
+    },
+    {
+      "id": "set-summary",
+      "key": "summary",
+      "value": "Mariano Marcos State University — City of Batac, Ilocos Norte. The mVLE hosts online course sites for every college."
+    },
+    {
+      "id": "set-allowSelfEnrol",
+      "key": "allowSelfEnrol",
+      "value": "1"
+    }
+  ]
+}
